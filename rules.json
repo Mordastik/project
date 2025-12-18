@@ -1,0 +1,7 @@
+{
+  "hand_size": 6,
+  "max_additions": 5,
+  "max_table_attacks": 6,
+  "allow_add_only_matching_ranks": true,
+  "win_requires_empty_deck": true
+}
